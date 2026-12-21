@@ -44,6 +44,10 @@ test('a missing or mistyped field makes it unreadable', () => {
     (file) => { file.dialIns[0].brewCount = '4'; },
     (file) => { file.coffees[0].methods = [1]; },
     (file) => { file.dialIns = null; },
+    (file) => { file.coffees[0].rating = '7'; },
+    (file) => { file.coffees[0].goodWithDairyMilk = 'yes'; },
+    (file) => { file.coffees[0].datedNotes = [{ text: 'no date' }]; },
+    (file) => { file.brews[0].coffeeID = 'not-a-uuid'; },
   ];
   for (const breakIt of broken) {
     const file = base();
@@ -69,4 +73,30 @@ test('impossible dates are unreadable', () => {
 test('a newer format than this helper knows is unreadable', () => {
   assert.equal(decode({ ...base(), formatVersion: 2 }), null);
   assert.ok(decode({ ...base(), formatVersion: 1 }));
+});
+
+test('a copy from an older Curvelog, without ratings or gear, still reads', () => {
+  const file = base();
+  for (const coffee of file.coffees) {
+    for (const key of ['rating', 'ratingOutOf', 'favorite', 'roast', 'species', 'arabicaPercent', 'robustaPercent',
+      'goodWithDairyMilk', 'goodWithPlantMilk', 'myNotes', 'datedNotes', 'roasterRating', 'roasterRatingOutOf']) delete coffee[key];
+  }
+  for (const brew of file.brews) {
+    for (const key of ['ratingOutOf', 'coffeeID', 'grinder', 'basket']) delete brew[key];
+  }
+  const snapshot = decode(file);
+  assert.ok(snapshot);
+  assert.equal(snapshot.coffees[0].rating, null);
+  assert.equal(snapshot.coffees[0].datedNotes, null);
+  assert.equal(snapshot.brews[0].grinder, null);
+});
+
+test('the coffee\'s rating, verdict and notes are read', () => {
+  const coffee = decode(base()).coffees[0];
+  assert.equal(coffee.rating, 7);
+  assert.equal(coffee.ratingOutOf, 10);
+  assert.equal(coffee.species, 'mix');
+  assert.equal(coffee.goodWithPlantMilk, null);
+  assert.equal(coffee.datedNotes[0].date.toISOString(), '2027-01-14T08:00:00.000Z');
+  assert.equal(coffee.datedNotes[0].daysOffRoast, 12);
 });

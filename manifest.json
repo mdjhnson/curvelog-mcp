@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "curvelog",
   "display_name": "Curvelog",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Read the coffee brews Curvelog keeps in iCloud Drive. Read-only, and it makes no network calls.",
   "long_description": "An unofficial helper for Curvelog, the brew log for iPhone and iPad. It reads the copy of your brews that Curvelog keeps in iCloud Drive (Settings → AI apps → Keep a copy for AI apps on a computer) so Claude can answer questions about them. It only reads, and it makes no network calls of its own. Curvelog works with the MAVO Lumicurve and BOOKOO Themis Ultra scales and is not affiliated with MAVO or BOOKOO.",
   "author": {
@@ -37,7 +37,7 @@
     },
     {
       "name": "find_coffees",
-      "description": "Find coffees by name or roaster, with the methods each was brewed with."
+      "description": "Find coffees by name or roaster, with your rating of each, roast, species, notes and the methods each was brewed with."
     },
     {
       "name": "get_dial_in",

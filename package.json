@@ -1,6 +1,6 @@
 {
   "name": "curvelog-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Read-only MCP server for the coffee brews Curvelog keeps in iCloud Drive. Unofficial helper; no network calls.",
   "type": "module",
   "bin": {

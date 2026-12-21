@@ -5,7 +5,7 @@
     },
     "isError" : false,
     "name" : "recent-default",
-    "text" : "The newest 3 brews, newest first:\n- 2027-01-15 07:00:00 · Señor Café from Made Up Roasters on Espresso · 18 g to 36 g, grind 12, 0:28 · tasted just right · 5 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000021\n- 2027-01-14 08:00:00 · Guji from Made Up Roasters on V60 · 15 g to 250 g, grind 6, 3:10 · tasted sour · 4 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000022\n- no date · Brew · id: 6F1D2A10-0000-4000-8000-000000000023",
+    "text" : "The newest 3 brews, newest first:\n- 2027-01-15 07:00:00 · Señor Café from Made Up Roasters on Espresso · 18 g to 36 g, grind 12, 0:28 · grinder Made Up Grinder · basket Made Up 18 g · tasted just right · 5 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000021\n- 2027-01-14 08:00:00 · Guji from Made Up Roasters on V60 · 15 g to 250 g, grind 6, 3:10 · grinder Hand Grinder · tasted sour · 4 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000022\n- no date · Brew · id: 6F1D2A10-0000-4000-8000-000000000023",
     "tool" : "list_recent_brews"
   },
   {
@@ -14,7 +14,7 @@
     },
     "isError" : false,
     "name" : "recent-two",
-    "text" : "The newest 2 brews, newest first:\n- 2027-01-15 07:00:00 · Señor Café from Made Up Roasters on Espresso · 18 g to 36 g, grind 12, 0:28 · tasted just right · 5 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000021\n- 2027-01-14 08:00:00 · Guji from Made Up Roasters on V60 · 15 g to 250 g, grind 6, 3:10 · tasted sour · 4 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000022",
+    "text" : "The newest 2 brews, newest first:\n- 2027-01-15 07:00:00 · Señor Café from Made Up Roasters on Espresso · 18 g to 36 g, grind 12, 0:28 · grinder Made Up Grinder · basket Made Up 18 g · tasted just right · 5 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000021\n- 2027-01-14 08:00:00 · Guji from Made Up Roasters on V60 · 15 g to 250 g, grind 6, 3:10 · grinder Hand Grinder · tasted sour · 4 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000022",
     "tool" : "list_recent_brews"
   },
   {
@@ -23,7 +23,7 @@
     },
     "isError" : false,
     "name" : "recent-too-many",
-    "text" : "The newest 3 brews, newest first:\n- 2027-01-15 07:00:00 · Señor Café from Made Up Roasters on Espresso · 18 g to 36 g, grind 12, 0:28 · tasted just right · 5 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000021\n- 2027-01-14 08:00:00 · Guji from Made Up Roasters on V60 · 15 g to 250 g, grind 6, 3:10 · tasted sour · 4 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000022\n- no date · Brew · id: 6F1D2A10-0000-4000-8000-000000000023",
+    "text" : "The newest 3 brews, newest first:\n- 2027-01-15 07:00:00 · Señor Café from Made Up Roasters on Espresso · 18 g to 36 g, grind 12, 0:28 · grinder Made Up Grinder · basket Made Up 18 g · tasted just right · 5 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000021\n- 2027-01-14 08:00:00 · Guji from Made Up Roasters on V60 · 15 g to 250 g, grind 6, 3:10 · grinder Hand Grinder · tasted sour · 4 of 5 stars · id: 6F1D2A10-0000-4000-8000-000000000022\n- no date · Brew · id: 6F1D2A10-0000-4000-8000-000000000023",
     "tool" : "list_recent_brews"
   },
   {
@@ -68,7 +68,7 @@
     },
     "isError" : false,
     "name" : "coffees-all",
-    "text" : "- Señor Café from Made Up Roasters · brewed on Espresso · id: 6F1D2A10-0000-4000-8000-000000000003\n- Guji from Made Up Roasters · brewed on V60, Chemex · id: 6F1D2A10-0000-4000-8000-000000000001\n- Kenya AA · a previous coffee · not brewed yet · id: 6F1D2A10-0000-4000-8000-000000000002",
+    "text" : "- Señor Café from Made Up Roasters · rated 7 of 10 · a favorite · dark roast · 40% Arabica, 60% Robusta · good in milk drinks with dairy milk · roaster rated 8 of 10 · brewed on Espresso · id: 6F1D2A10-0000-4000-8000-000000000003\n  My notes: Best as a flat white. - Kenya next time\n  My note on 2027-01-05 (1 day off roast): Too fresh still.\n  My note on 2027-01-14 (12 days off roast): Sweeter at 12 days.\n- Guji from Made Up Roasters · rated 9 of 10 · light roast · Arabica and Robusta · good in milk drinks with plant milk · roaster rated 8 of 10 · brewed on V60, Chemex · id: 6F1D2A10-0000-4000-8000-000000000001\n  My note on 2027-01-13: Blueberry.\n- Kenya AA · a previous coffee · not brewed yet · id: 6F1D2A10-0000-4000-8000-000000000002",
     "tool" : "find_coffees"
   },
   {
@@ -77,7 +77,7 @@
     },
     "isError" : false,
     "name" : "coffees-query-roaster",
-    "text" : "- Señor Café from Made Up Roasters · brewed on Espresso · id: 6F1D2A10-0000-4000-8000-000000000003\n- Guji from Made Up Roasters · brewed on V60, Chemex · id: 6F1D2A10-0000-4000-8000-000000000001",
+    "text" : "- Señor Café from Made Up Roasters · rated 7 of 10 · a favorite · dark roast · 40% Arabica, 60% Robusta · good in milk drinks with dairy milk · roaster rated 8 of 10 · brewed on Espresso · id: 6F1D2A10-0000-4000-8000-000000000003\n  My notes: Best as a flat white. - Kenya next time\n  My note on 2027-01-05 (1 day off roast): Too fresh still.\n  My note on 2027-01-14 (12 days off roast): Sweeter at 12 days.\n- Guji from Made Up Roasters · rated 9 of 10 · light roast · Arabica and Robusta · good in milk drinks with plant milk · roaster rated 8 of 10 · brewed on V60, Chemex · id: 6F1D2A10-0000-4000-8000-000000000001\n  My note on 2027-01-13: Blueberry.",
     "tool" : "find_coffees"
   },
   {
@@ -86,7 +86,7 @@
     },
     "isError" : false,
     "name" : "coffees-query-accent",
-    "text" : "- Señor Café from Made Up Roasters · brewed on Espresso · id: 6F1D2A10-0000-4000-8000-000000000003",
+    "text" : "- Señor Café from Made Up Roasters · rated 7 of 10 · a favorite · dark roast · 40% Arabica, 60% Robusta · good in milk drinks with dairy milk · roaster rated 8 of 10 · brewed on Espresso · id: 6F1D2A10-0000-4000-8000-000000000003\n  My notes: Best as a flat white. - Kenya next time\n  My note on 2027-01-05 (1 day off roast): Too fresh still.\n  My note on 2027-01-14 (12 days off roast): Sweeter at 12 days.",
     "tool" : "find_coffees"
   },
   {

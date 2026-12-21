@@ -35,18 +35,18 @@ Apps that run local MCP servers start this helper with Node.js, so install Node.
   "mcpServers": {
     "curvelog": {
       "command": "npx",
-      "args": ["-y", "github:mdjhnson/curvelog-mcp#v1.0.0"]
+      "args": ["-y", "github:mdjhnson/curvelog-mcp#v1.1.0"]
     }
   }
 }
 ```
 
-When the app starts the helper, `npx` downloads it from GitHub (the `v1.0.0` release named in the settings), so your computer needs the internet at that moment. The helper itself makes no network calls once it's running.
+When the app starts the helper, `npx` downloads it from GitHub (the `v1.1.0` release named in the settings), so your computer needs the internet at that moment. The helper itself makes no network calls once it's running.
 
 If your iCloud Drive isn't in the usual place, add `--dir` and the folder:
 
 ```json
-"args": ["-y", "github:mdjhnson/curvelog-mcp#v1.0.0", "--dir", "D:\\iCloudDrive\\Curvelog"]
+"args": ["-y", "github:mdjhnson/curvelog-mcp#v1.1.0", "--dir", "D:\\iCloudDrive\\Curvelog"]
 ```
 
 ChatGPT on the web can only reach servers on the internet, so it can't use this helper. Instead, export a brew's curve as JSON from Curvelog and attach the file to your chat.
